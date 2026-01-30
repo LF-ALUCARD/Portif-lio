@@ -402,6 +402,7 @@ h3 {
     left: 50%;
     transform: translateX(-50%);
     animation: bounce 2s infinite;
+    text-decoration: none;
 }
 
 .scroll-arrow {
@@ -845,6 +846,68 @@ h3 {
 .form-group textarea {
     resize: vertical;
     min-height: 120px;
+}
+
+/* About Section - estilos elegantes */
+.about {
+    padding: 100px 0;
+    background: linear-gradient(180deg, var(--bg-secondary), #ffffff);
+}
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.about-text {
+    background: linear-gradient(135deg, #ffffff, #f7fafc);
+    padding: 2.25rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-medium);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+.about-text p {
+    margin-bottom: 1rem;
+}
+.about-cta {
+    margin-top: 1rem;
+    font-style: italic;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+.about-social {
+    margin-top: 1.25rem;
+    display: flex;
+    gap: 0.75rem;
+}
+.about-social .social-link {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: 50%;
+    border: 1px solid rgba(33, 150, 83, 0.12);
+    color: var(--primary-color);
+    box-shadow: none;
+    transition: var(--transition);
+}
+.about-social .social-link:hover {
+    background: var(--primary-color);
+    color: var(--text-light);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-light);
+}
+
+@media (max-width: 768px) {
+    .about-text { text-align: center; }
+    .about-social { justify-content: center; }
 }
 
 /* Footer */
